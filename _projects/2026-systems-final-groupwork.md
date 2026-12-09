@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "Hot Air Balloon as a Control System"
+title: "Hot Air Balloon PID"
 description: "MAE 3260 Final Group Work: Exploring a System of Interest Report"
 technologies: [System Dynamics, MATLAB, Simulink, Feedback Control]
 image: assets/images/balloon.webp
