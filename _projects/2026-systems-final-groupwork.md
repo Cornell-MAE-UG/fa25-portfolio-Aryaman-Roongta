@@ -1,8 +1,9 @@
 ---
 layout: project
-title: "Blowing Hot Air"
+title: "Hot Air Balloon as a Control System"
 description: "MAE 3260 Final Group Work: Exploring a System of Interest Report"
 technologies: [System Dynamics, MATLAB, Simulink, Feedback Control]
+image: assets/images/balloon.webp
 ---
 
 **Raina Abdul Kader, Dani Cheng, James Kurtis, Aryaman Roongta**
