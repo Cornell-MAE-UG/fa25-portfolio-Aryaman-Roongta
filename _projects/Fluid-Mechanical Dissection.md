@@ -3,6 +3,7 @@ layout: project
 title: "Fluid-Mechanical Dissection: Hydraulic Wheel Motor"
 description: "MAE 3230 Fluid Mechanics final project"
 technologies: [Mechanical Dissection, Hydraulic Motors, Fluid Mechanics]
+image: assets/images/Fluids.webp
 ---
 
 <div style="border:1px solid #ddd; border-radius:10px; padding:1rem 1.25rem; margin:1rem 0 1.5rem 0; background:#fafafa;">
