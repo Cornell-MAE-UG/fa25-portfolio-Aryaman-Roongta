@@ -4,7 +4,13 @@ layout: default
 
 <h1>{{ page.title }}</h1>
 
+{% if page.wide_project_image %}
+<figure class="my-4" style="width: min(900px, calc(100vw - 2rem)); margin-left: 50%; transform: translateX(-50%);">
+  <img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="img-fluid w-100 d-block rounded shadow-sm" />
+</figure>
+{% else %}
 <p><img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="project-image" /></p>
+{% endif %}
 
 {{ content }}
 

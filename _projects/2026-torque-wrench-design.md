@@ -4,6 +4,7 @@ title: "600 in·lbf Torque Wrench"
 description: "Sizing and finite element assessment of a 3/8-inch beam-type torque wrench"
 technologies: [MATLAB, ANSYS Mechanical, Granta EduPack, Solid Modeling]
 image: assets/wrench/wrench_dimensions.png
+wide_project_image: true
 imagealt: "Dimensioned drawing of the 23-inch torque wrench and its square drive"
 ---
 
