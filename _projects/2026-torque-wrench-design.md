@@ -9,6 +9,8 @@ imagealt: "Dimensioned drawing of the 23-inch torque wrench and its square drive
 
 **Aryaman Roongta · Cornell MAE 3270 · Fall 2026**
 
+Project collaborator: **Katherine Collard**.
+
 <div class="row g-3 my-3">
   <div class="col-12 col-md-4"><div class="border rounded p-3 h-100"><strong class="fs-4">600 in·lbf</strong><br>Rated torque</div></div>
   <div class="col-12 col-md-4"><div class="border rounded p-3 h-100"><strong class="fs-4">1.0106 in</strong><br>FEA load-point deflection</div></div>
