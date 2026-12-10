@@ -256,13 +256,21 @@ fprintf('Drive fatigue SF using axial S-N and von Mises as a proxy: %.2f\n',Sf/s
 
 ## Reflection
 
-**What else would I consider before selling the wrench?** I would check grip comfort, dial legibility, bidirectional calibration, overload behavior, and whether the surface finish holds up to repeated workshop use. I would compare the material waste and lead time of machining from bar with forging closer to the final shape, and include calibration and inspection in the unit cost.
+### 1. What would I consider before manufacturing and selling it?
 
-**What would I need to learn?** I would need to understand how forging and heat treatment affect properties at the drive, how much distortion to expect, and which fits and tolerances keep the indicator repeatable. I would also learn how to design a bidirectional calibration fixture and a reversed-torque fatigue test that reproduces socket engagement.
+The first thing I’d want to know is whether the 23-inch handle is actually comfortable to use. It gives us the deflection we wanted, but that length could be annoying if you’re trying to torque a bolt in a tight space. I’d also check whether the scale is easy to read from a normal working angle, what happens if someone pulls past the rated torque, and whether the finish holds up to greasy hands and a damp toolbox. On the cost side, I’d compare machining it from bar with forging closer to the final shape. The CAD weight tells me how much steel ends up in the wrench. I’d still need to account for the steel we cut away, the machining time, and the cost of calibrating each tool.
 
-**Where would I get that information?** I would start with the applicable torque-tool standards and ask a calibration lab how it qualifies repeatability. I would bring the drawing to a machinist and a heat-treatment supplier for process feedback, then validate the assumptions by instrumenting a prototype and comparing strain and displacement against the model.
+### 2. What else would I need to learn to design, cost, and manufacture it?
 
-**How would I keep learning as an engineer?** The beam model was fast enough to screen several lengths, while the FEM showed why the local geometry needed a different level of analysis. I would keep using hand models to form a prediction, get feedback from people who build and test the hardware, and record where measurements disagree so the next design starts from better assumptions.
+I know how to size the handle for a target deflection. I’d still need to learn how to turn that deflection into a reading I’d trust. That means designing the indicator, figuring out which tolerances affect the reading, and checking how much it changes depending on where someone grips the wrench. I’d also need to work out the machining and heat-treatment sequence. I’d want to know how much the part moves during heat treatment and which features need to be finished afterward. Once I had that process laid out, I could ask for quotes based on an actual drawing and process plan.
+
+### 3. How would I get that information if my job depended on it?
+
+I’d bring the drawing to a machinist and ask how they’d hold the part, which features would take the longest, and where they’d change the dimensions or tolerances. I’d talk to a calibration lab and ask to see a wrench go through a calibration so I could understand how the test is actually done. I’d also ask the material supplier for fatigue data for the specific heat-treated condition. For the questions that still matter after those conversations, I’d make a prototype, load it in both directions, and compare the readings with what I predicted.
+
+### 4. Why is lifelong learning essential for engineers, and how would I approach it?
+
+One thing I’ve noticed on Cornell Racing is that every time I take on more responsibility, I find out how much I still have to learn. I can be comfortable designing a part in CAD and still have no idea how a machinist would hold it or how we’d tell if it was starting to fail in testing. I expect that to keep happening as I work on bigger systems. The way I learn best is by having a real problem in front of me, taking a first pass at it, and bringing my reasoning to someone with more experience. I want to make a habit of asking *why* they would do it differently, so I can make a better call myself the next time.
 
 ## References
 
